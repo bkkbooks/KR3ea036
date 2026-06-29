@@ -1,0 +1,4668 @@
+canonical_identifier: bkk:krp/KR3ea036/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ea036/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 類經
+  identifiers:
+    krp: KR3ea036
+  tags:
+    kr-categories: KR3ea
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea036.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ea036_000-jc.yaml, hash: 'sha256:e1e15b573e5c162859b6c501c286e8be54cab3c8890f2469aa0785e8f4a8243c'}
+  - {seq: 1, filename: KR3ea036_001-jc.yaml, hash: 'sha256:66cc13af405ba7fdfaab8e4998b4b692a3fa82a455f2d30deb362f00d9a9a3a9'}
+  - {seq: 2, filename: KR3ea036_002-jc.yaml, hash: 'sha256:a83847cbf1cf0f52286e935d242ecf96cec2c087faed3c1acb54fc41cda4abcd'}
+  - {seq: 3, filename: KR3ea036_003-jc.yaml, hash: 'sha256:038f60543ed7d614f2609f446a102527d64780e68af1cc3d317406da91f1ae1a'}
+  - {seq: 4, filename: KR3ea036_004-jc.yaml, hash: 'sha256:1ee746597cdce06d1a803364058a7144b1b84996c07d1b5c97276f1853ed7e95'}
+  - {seq: 5, filename: KR3ea036_005-jc.yaml, hash: 'sha256:b323ae808b1bf9bca73a166f007fc5e7915b1043ac2a1823b570bca4b6b52355'}
+  - {seq: 6, filename: KR3ea036_006-jc.yaml, hash: 'sha256:1f4a5b19b48bdf8ee27a3f6fdd8d3fdb079556a615a5fad4872262f9a8b2764b'}
+  - {seq: 7, filename: KR3ea036_007-jc.yaml, hash: 'sha256:6352b56b6de1266b5ae472b411ca68178c07014ac37cdf5dc7f870a262f5deb5'}
+  - {seq: 8, filename: KR3ea036_008-jc.yaml, hash: 'sha256:2edb0d83ec66a8ea4b651e5f10d5d7c6cf8bdbf803040f6eeef73de51f79b30b'}
+  - {seq: 9, filename: KR3ea036_009-jc.yaml, hash: 'sha256:e20fe27c44edf87765056e11fabde82ac4d7e1df5e8e34b36a0f07d8dfdccb18'}
+  - {seq: 10, filename: KR3ea036_010-jc.yaml, hash: 'sha256:55ad867b92c0474b256933ad8133df7cad82ce3375aae7070ab36c519444eb86'}
+  - {seq: 11, filename: KR3ea036_011-jc.yaml, hash: 'sha256:dea0d28aefa5207370646058d6c381d314b45065e3a28a90129ebcb80c56e687'}
+  - {seq: 12, filename: KR3ea036_012-jc.yaml, hash: 'sha256:2d9ac18d27b9e512f9acb1776e5e12763de875af2fb051c867d843a9c9a5c79b'}
+  - {seq: 13, filename: KR3ea036_013-jc.yaml, hash: 'sha256:2aca261152b62b364b3d70a96a10d334a0cb845fc401435b8c1fa2c6fa9a1a7d'}
+  - {seq: 14, filename: KR3ea036_014-jc.yaml, hash: 'sha256:22db7bedc13c76ce936dfaa0e18ec3917a8901c67b4d526073ba522f2918cf7c'}
+  - {seq: 15, filename: KR3ea036_015-jc.yaml, hash: 'sha256:353d9979274cef6d77a54db67ae363c0eb63eeb9f9060c2e41ad7a5c76d877a4'}
+  - {seq: 16, filename: KR3ea036_016-jc.yaml, hash: 'sha256:ec2ac9b46e4743c6d4bdc7ac0c7267b993c0c3ec2ef577b7fddca027b3447485'}
+  - {seq: 17, filename: KR3ea036_017-jc.yaml, hash: 'sha256:8531d76bbe8073a74801295591dc62d51a534360b1687c59d66411c09907a9ee'}
+  - {seq: 18, filename: KR3ea036_018-jc.yaml, hash: 'sha256:05aa77ef02d79052da4f5257b52eff49ecf61a297b308331ada5df335b7018b0'}
+  - {seq: 19, filename: KR3ea036_019-jc.yaml, hash: 'sha256:6230018862ef58c99be2e4da7bdd7ce8724800977a7fa4dc32321c24b8b47179'}
+  - {seq: 20, filename: KR3ea036_020-jc.yaml, hash: 'sha256:7db7fc3eb829d4e225a03e1a8cd7de96f6e2c3baea82c65ef7b593e42790363e'}
+  - {seq: 21, filename: KR3ea036_021-jc.yaml, hash: 'sha256:f1c7223baa9175e390578bdb19e36e0b59b2ebf6c1b88075b21619a21da8a861'}
+  - {seq: 22, filename: KR3ea036_022-jc.yaml, hash: 'sha256:766d87ab6a97fbbce19d396a5d4408bf6b4fb2c9b5c01611f1bbc38b4f60faa0'}
+  - {seq: 23, filename: KR3ea036_023-jc.yaml, hash: 'sha256:309cd2ce7ea08d98f3eddc4c105fc0e05935663c771215294319fa60d32822c4'}
+  - {seq: 24, filename: KR3ea036_024-jc.yaml, hash: 'sha256:314abff1c33dc5ebf47f7a168d497be6f8423e35a327c1cd2fc373c72e86f043'}
+  - {seq: 25, filename: KR3ea036_025-jc.yaml, hash: 'sha256:b31354592d62ad0e30a3e519522d6ce97b00d8ab9f3983fcc14af492f83aee50'}
+  - {seq: 26, filename: KR3ea036_026-jc.yaml, hash: 'sha256:75befe2d6b33237d4d43ae144c4f0814f1bf6d9cfe22c6f9aebb174b84eceb29'}
+  - {seq: 27, filename: KR3ea036_027-jc.yaml, hash: 'sha256:e8a74a52c40d73ca36a05fa21bcdbc2c937801cb3905bb4eed89b38c75e4a53a'}
+  - {seq: 28, filename: KR3ea036_028-jc.yaml, hash: 'sha256:232322a2d6ce06448b6a9c2cefad88d8df1bc36efee26d7383ef0a3b559b5e31'}
+  - {seq: 29, filename: KR3ea036_029-jc.yaml, hash: 'sha256:d6b5c1b725aaffb615d704b23ce77e8ec2b6f8038bc5eadd07ad86f5acb57c29'}
+  - {seq: 30, filename: KR3ea036_030-jc.yaml, hash: 'sha256:8a670ff3e186c07365cfc74dd76a8e605e777b0a2cd2eed6073e2a72e61ce6a5'}
+  - {seq: 31, filename: KR3ea036_031-jc.yaml, hash: 'sha256:53452ce082921eeb562702fe585b5eb2beb25ad8651cb881c012e90362ade2dc'}
+  - {seq: 32, filename: KR3ea036_032-jc.yaml, hash: 'sha256:a469d38d402264f1510cc124778422761ccbddd4653001784d01f8c905be1fd8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ea036_000-jc.markers.yaml, hash: 'sha256:e1f18a3a0388a06994084a0b049fb172487b5d44038bbe2a8633ed4a9210f4ed'}
+  - {seq: 1, role: markers, filename: assets/KR3ea036_001-jc.markers.yaml, hash: 'sha256:5db65c7aba3032b1cac1ba274f27e519cd774b7d264b1f31c0cd8ecf6b7927a6'}
+  - {seq: 2, role: markers, filename: assets/KR3ea036_002-jc.markers.yaml, hash: 'sha256:059415f82fc86a4604de71285ebed33355197453d0c31024462cddfaf3745daa'}
+  - {seq: 3, role: markers, filename: assets/KR3ea036_003-jc.markers.yaml, hash: 'sha256:8a87fe975044cb22f1040e4ff2e0bf748557af42ed3dc4c21877e729a11bf381'}
+  - {seq: 4, role: markers, filename: assets/KR3ea036_004-jc.markers.yaml, hash: 'sha256:5c8bf6d483e2ad43dae3d960380b501058a66c6e22e32fd6aeea3b3ae51919b9'}
+  - {seq: 5, role: markers, filename: assets/KR3ea036_005-jc.markers.yaml, hash: 'sha256:930d9de6d1929e370b127da9754dfaf866ea18eaaca19921cf3cc66d1ac9d179'}
+  - {seq: 6, role: markers, filename: assets/KR3ea036_006-jc.markers.yaml, hash: 'sha256:89d2cd9f44ff14cc130a0cc8388e3e7a23eb6237b67ebb9556791076027943f9'}
+  - {seq: 7, role: markers, filename: assets/KR3ea036_007-jc.markers.yaml, hash: 'sha256:683671377543b1f38010d7353ba7e869605fecd582c37c6102c4746d4b30edf2'}
+  - {seq: 8, role: markers, filename: assets/KR3ea036_008-jc.markers.yaml, hash: 'sha256:ca8786ec6ea113c97fa22194584a8de8b4539c21397e546d49e3f51af30a3fdb'}
+  - {seq: 9, role: markers, filename: assets/KR3ea036_009-jc.markers.yaml, hash: 'sha256:b812a253234500b96b3e71e51192abd10c003d07a03227b8615e8ee5432d3ef8'}
+  - {seq: 10, role: markers, filename: assets/KR3ea036_010-jc.markers.yaml, hash: 'sha256:86c7a7634c72cc14959bb355b8cd615107cab50621f33fa28d9a4553f31a009b'}
+  - {seq: 11, role: markers, filename: assets/KR3ea036_011-jc.markers.yaml, hash: 'sha256:49e0d3f3a4cf041f62199223bbbc898c187ea00bf82a28c12e14f4208fd049b7'}
+  - {seq: 12, role: markers, filename: assets/KR3ea036_012-jc.markers.yaml, hash: 'sha256:41f870a41ec142225e935dedb8107156358b661f8b985f71b3f611d1495d087a'}
+  - {seq: 13, role: markers, filename: assets/KR3ea036_013-jc.markers.yaml, hash: 'sha256:88e80c734f3c893abae58e66da190f5d1f00ff5978b3d7326af6c3129be26368'}
+  - {seq: 14, role: markers, filename: assets/KR3ea036_014-jc.markers.yaml, hash: 'sha256:b0b9cb485f33210ebade98760abe2b94f49beec00d7e5d1116c5ffc966e5d6af'}
+  - {seq: 15, role: markers, filename: assets/KR3ea036_015-jc.markers.yaml, hash: 'sha256:a98f7b7fa0dae23ff9e4e46b3053eea33448ee8ca557465ae5700a347056f1e6'}
+  - {seq: 16, role: markers, filename: assets/KR3ea036_016-jc.markers.yaml, hash: 'sha256:9a889b412a74c09c3aa694bfadef0e5bc8e53310c6364323b008eea8211ad184'}
+  - {seq: 17, role: markers, filename: assets/KR3ea036_017-jc.markers.yaml, hash: 'sha256:19ff1ca89b99fa85e325e45a55e23fd35ee3499230af993587f148ec8b0888a5'}
+  - {seq: 18, role: markers, filename: assets/KR3ea036_018-jc.markers.yaml, hash: 'sha256:75f19077f7198b4675bb4e06d2f808ac67424bf2eafe9a100d2d306eb048dbb4'}
+  - {seq: 19, role: markers, filename: assets/KR3ea036_019-jc.markers.yaml, hash: 'sha256:c839aa6e50ff93fffe01c8227b3e8d151a7ea9eb5d2729e4d141f219ecdf9645'}
+  - {seq: 20, role: markers, filename: assets/KR3ea036_020-jc.markers.yaml, hash: 'sha256:f085a728a24851412a3251c367dab0e602b24664b36b9eaa43e76d206d29a2e2'}
+  - {seq: 21, role: markers, filename: assets/KR3ea036_021-jc.markers.yaml, hash: 'sha256:6801dfe89cbc72bb49b13360390297cd56cf66e741aa24ae613917f1341cda44'}
+  - {seq: 22, role: markers, filename: assets/KR3ea036_022-jc.markers.yaml, hash: 'sha256:3c782cd950813e9d61718c34270690ebae9aa7c57b38d13b75e54ea01e605981'}
+  - {seq: 23, role: markers, filename: assets/KR3ea036_023-jc.markers.yaml, hash: 'sha256:6129054cea0066119797653db773341e6c74b662a7d16a65ac96803fdb11196e'}
+  - {seq: 24, role: markers, filename: assets/KR3ea036_024-jc.markers.yaml, hash: 'sha256:8aa568bffaf04fec12e9e73060e89bf44462703f06fa78a84e23a645e77f05e2'}
+  - {seq: 25, role: markers, filename: assets/KR3ea036_025-jc.markers.yaml, hash: 'sha256:4c0eb035435b2259b68f730df27185f6b2021c53302e78c5c33755841295ade4'}
+  - {seq: 26, role: markers, filename: assets/KR3ea036_026-jc.markers.yaml, hash: 'sha256:da6652c0831d3f74a77901f01acd07a9c8577c818b034235c95898b9c32fef24'}
+  - {seq: 27, role: markers, filename: assets/KR3ea036_027-jc.markers.yaml, hash: 'sha256:2d0581d2d8bb5e1e122dae49b8bff692eb9e13f546f17a786f7f8ebc87616404'}
+  - {seq: 28, role: markers, filename: assets/KR3ea036_028-jc.markers.yaml, hash: 'sha256:d23297fc562f38e3a04cfe415757424113bfdad3f63bd60258c6270ced358e64'}
+  - {seq: 29, role: markers, filename: assets/KR3ea036_029-jc.markers.yaml, hash: 'sha256:a5a9f2075d6af578de5d0a9b79225e0e54bec81666877cb34ee155750af86672'}
+  - {seq: 30, role: markers, filename: assets/KR3ea036_030-jc.markers.yaml, hash: 'sha256:e06a174e2dac8cadec84cec80b3b088669dc3bc256c81ebb39005221b24bea2d'}
+  - {seq: 31, role: markers, filename: assets/KR3ea036_031-jc.markers.yaml, hash: 'sha256:6a941de41b46040c232f665a3538f196b3ef2b1ca681da09be4fb5e38fd1dc1e'}
+  - {seq: 32, role: markers, filename: assets/KR3ea036_032-jc.markers.yaml, hash: 'sha256:d19b6924a5f8a2256944591f3c7cdbdb317b0f9a134ac4e46efebbeaf3951511'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ea036_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 1791
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ea036_jc_000-d3.h1s1
+    span:
+    - front
+    - 1791
+    - 3364
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea036_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 6616
+  label: 一卷
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea036_jc_001-d4d4
+    span:
+    - body
+    - 60
+    - 6616
+  label: 攝生類
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ea036_jc_001-d4.d4d2
+    span:
+    - body
+    - 63
+    - 926
+  label: 一上古之人春秋百歲今時之人半百而衰
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea036_jc_001-d4.d4d3
+    span:
+    - body
+    - 926
+    - 1408
+  label: 二上古聖人之教下
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea036_jc_001-d4.d4d4
+    span:
+    - body
+    - 1408
+    - 3556
+  label: 三古有真人至人聖人賢人
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea036_jc_001-d4.d4d5
+    span:
+    - body
+    - 3556
+    - 4606
+  label: 四四氣調神
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea036_jc_001-d4.d4d6
+    span:
+    - body
+    - 4606
+    - 5365
+  label: 五天氣清靜藏德不止聖人從之故無奇病
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea036_jc_001-d4.d4d7
+    span:
+    - body
+    - 5365
+    - 6210
+  label: 六四時陰陽從之則生逆之則死
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea036_jc_001-d4.d4d8
+    span:
+    - body
+    - 6210
+    - 6616
+  label: 七不治已病治未病
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea036_jc_002-d5.h1s1
+    span:
+    - body
+    - 0
+    - 8895
+  label: 二卷
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ea036_jc_002-d5d2
+    span:
+    - body
+    - 2
+    - 8895
+  label: 陰陽類
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ea036_jc_002-d5.d2d2
+    span:
+    - body
+    - 5
+    - 4159
+  label: 一陰陽應象
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea036_jc_002-d5.d2d3
+    span:
+    - body
+    - 4159
+    - 6229
+  label: 二法陰陽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea036_jc_002-d5.d2d4
+    span:
+    - body
+    - 6229
+    - 6627
+  label: 三天不足西北地不滿東南
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea036_jc_002-d5.d2d5
+    span:
+    - body
+    - 6627
+    - 7849
+  label: 四天精地形氣通於人
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea036_jc_002-d5.d2d6
+    span:
+    - body
+    - 7849
+    - 8895
+  label: 五陰陽之中復有陰陽
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.h1s1
+    span:
+    - body
+    - 0
+    - 23174
+  label: 三卷
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6d2
+    span:
+    - body
+    - 2
+    - 23174
+  label: 藏象類
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d2
+    span:
+    - body
+    - 5
+    - 1510
+  label: 一十二官
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d3
+    span:
+    - body
+    - 1510
+    - 2541
+  label: 二藏象
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d4
+    span:
+    - body
+    - 2541
+    - 3363
+  label: 三臟腑有相合三焦曰孤府
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d5
+    span:
+    - body
+    - 3363
+    - 4521
+  label: 四五臟之應各有收受
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d6
+    span:
+    - body
+    - 4521
+    - 6886
+  label: 五四時陰陽外內之應
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d7
+    span:
+    - body
+    - 6886
+    - 8913
+  label: 六五氣之合人萬物之生化
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d8
+    span:
+    - body
+    - 8913
+    - 9314
+  label: 七脾不主時
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d9
+    span:
+    - body
+    - 9314
+    - 9909
+  label: 八五臟所合所榮所主五味所宜所傷之病
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d10
+    span:
+    - body
+    - 9909
+    - 12848
+  label: 九本神
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d11
+    span:
+    - body
+    - 12848
+    - 13273
+  label: 十五臟異藏虛實異病
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d12
+    span:
+    - body
+    - 13273
+    - 15348
+  label: 十一氣口獨為五臟主
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d13
+    span:
+    - body
+    - 15348
+    - 15982
+  label: 十二食飲之氣歸輸臟腑
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d14
+    span:
+    - body
+    - 15982
+    - 18629
+  label: 十三有子無子女盡七七男盡八八
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d15
+    span:
+    - body
+    - 18629
+    - 20494
+  label: 十四天年常度
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d16
+    span:
+    - body
+    - 20494
+    - 21394
+  label: 十五壽夭
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d17
+    span:
+    - body
+    - 21394
+    - 22305
+  label: 十六人身應天地
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea036_jc_003-d6.d2d18
+    span:
+    - body
+    - 22305
+    - 23174
+  label: 十七婦人無須氣血多少
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.h1s1
+    span:
+    - body
+    - 0
+    - 20607
+  label: 四卷
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7d2
+    span:
+    - body
+    - 2
+    - 20607
+  label: 藏象類
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d2
+    span:
+    - body
+    - 5
+    - 721
+  label: 十八老壯少小脂膏肉瘦之別
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d3
+    span:
+    - body
+    - 721
+    - 1693
+  label: 十九血氣陰陽清濁
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d4
+    span:
+    - body
+    - 1693
+    - 2693
+  label: 二十首面耐寒因於氣聚
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d5
+    span:
+    - body
+    - 2693
+    - 4554
+  label: 二十一堅弱勇怯受病忍痛不同
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d6
+    span:
+    - body
+    - 4554
+    - 4924
+  label: 二十二耐痛耐毒強弱不同
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d7
+    span:
+    - body
+    - 4924
+    - 5480
+  label: 二十三奇恆臟腑藏瀉不同
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d8
+    span:
+    - body
+    - 5480
+    - 6615
+  label: 二十四逆順相傳至困而死
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d9
+    span:
+    - body
+    - 6615
+    - 7766
+  label: 二十五精氣津液血脈脫則為病
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d10
+    span:
+    - body
+    - 7766
+    - 8342
+  label: 二十六腸胃小大之數
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d11
+    span:
+    - body
+    - 8342
+    - 8851
+  label: 二十七平人絕谷七日而死
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d12
+    span:
+    - body
+    - 8851
+    - 11628
+  label: 二十八本藏二十五變
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d13
+    span:
+    - body
+    - 11628
+    - 12408
+  label: 二十九身形候臟腑
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d14
+    span:
+    - body
+    - 12408
+    - 14770
+  label: 三十人有陰陽治分五態
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d15
+    span:
+    - body
+    - 14770
+    - 19911
+  label: 三十一陰陽二十五人
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea036_jc_004-d7.d2d16
+    span:
+    - body
+    - 19911
+    - 20607
+  label: 三十二五音五味分配臟腑
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.h1s1
+    span:
+    - body
+    - 0
+    - 23773
+  label: 五卷
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8d2
+    span:
+    - body
+    - 2
+    - 23773
+  label: 脈色類
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d2
+    span:
+    - body
+    - 5
+    - 634
+  label: 一診法常以平旦
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d3
+    span:
+    - body
+    - 634
+    - 2324
+  label: 二部位
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d4
+    span:
+    - body
+    - 2324
+    - 2945
+  label: 三呼吸至數
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d5
+    span:
+    - body
+    - 2945
+    - 4377
+  label: 四五臟之氣脈有常數
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d6
+    span:
+    - body
+    - 4377
+    - 6103
+  label: 五三部九候
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d7
+    span:
+    - body
+    - 6103
+    - 6368
+  label: 六七診
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d8
+    span:
+    - body
+    - 6368
+    - 7871
+  label: 七診有十度診有陰陽
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d9
+    span:
+    - body
+    - 7871
+    - 10422
+  label: 八診有大方
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d10
+    span:
+    - body
+    - 10422
+    - 11559
+  label: 九脈合四時陰陽規矩
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d11
+    span:
+    - body
+    - 11559
+    - 13880
+  label: 十四時臟脈病有太過不及
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d12
+    span:
+    - body
+    - 13880
+    - 15976
+  label: 十一脈分四時無胃曰死
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d13
+    span:
+    - body
+    - 15976
+    - 17404
+  label: 十二逆從四時無胃亦死
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d14
+    span:
+    - body
+    - 17404
+    - 18481
+  label: 十三五臟平病死脈胃氣為本
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d15
+    span:
+    - body
+    - 18481
+    - 18946
+  label: 十四三陽脈體
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d16
+    span:
+    - body
+    - 18946
+    - 20317
+  label: 十五六經獨至病脈分治
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d17
+    span:
+    - body
+    - 20317
+    - 21262
+  label: 十六寸口尺脈診諸病
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d18
+    span:
+    - body
+    - 21262
+    - 22889
+  label: 十七三診六變與尺相應
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea036_jc_005-d8.d2d19
+    span:
+    - body
+    - 22889
+    - 23773
+  label: 十八診尺論疾
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.h1s1
+    span:
+    - body
+    - 0
+    - 24878
+  label: 六卷
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9d2
+    span:
+    - body
+    - 2
+    - 24878
+  label: 脈色類
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d2
+    span:
+    - body
+    - 5
+    - 3054
+  label: 十九臟脈六變病刺不同
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d3
+    span:
+    - body
+    - 3054
+    - 4113
+  label: 二十搏堅耎散為病不同
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d4
+    span:
+    - body
+    - 4113
+    - 5522
+  label: 二十一諸脈證診法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d5
+    span:
+    - body
+    - 5522
+    - 7554
+  label: 二十二關格
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d6
+    span:
+    - body
+    - 7554
+    - 8176
+  label: 二十三孕脈
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d7
+    span:
+    - body
+    - 8176
+    - 11177
+  label: 二十四諸經脈證死期
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d8
+    span:
+    - body
+    - 11177
+    - 13329
+  label: 二十五決死生
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d9
+    span:
+    - body
+    - 13329
+    - 14240
+  label: 二十六脈有陰陽真臟
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d10
+    span:
+    - body
+    - 14240
+    - 15622
+  label: 二十七骨枯肉陷真臟脈見者死
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d11
+    span:
+    - body
+    - 15622
+    - 15968
+  label: 二十八真臟脈死期
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d12
+    span:
+    - body
+    - 15968
+    - 16455
+  label: 二十九陰陽虛搏病候死期
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d13
+    span:
+    - body
+    - 16455
+    - 16816
+  label: 三十精明五色
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d14
+    span:
+    - body
+    - 16816
+    - 17697
+  label: 三十一五官五閱
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d15
+    span:
+    - body
+    - 17697
+    - 21374
+  label: 三十二色藏部位脈病易難
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d16
+    span:
+    - body
+    - 21374
+    - 22405
+  label: 三十三色脈諸診
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d17
+    span:
+    - body
+    - 22405
+    - 23596
+  label: 三十四能合脈色可以萬全
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d18
+    span:
+    - body
+    - 23596
+    - 24116
+  label: 三十五經有常色絡無常變
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d19
+    span:
+    - body
+    - 24116
+    - 24429
+  label: 三十六新病久病毀傷脈色
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea036_jc_006-d9.d2d20
+    span:
+    - body
+    - 24429
+    - 24878
+  label: 三十七五臟五色死生
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.h1s1
+    span:
+    - body
+    - 0
+    - 25308
+  label: 七卷
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10d2
+    span:
+    - body
+    - 2
+    - 25308
+  label: 經絡類
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d2
+    span:
+    - body
+    - 5
+    - 454
+  label: 一人始生先成精脈道通血氣行
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d3
+    span:
+    - body
+    - 454
+    - 6482
+  label: 二十二經脈
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d4
+    span:
+    - body
+    - 6482
+    - 8157
+  label: 三十二經離合
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d5
+    span:
+    - body
+    - 8157
+    - 12081
+  label: 四十二經筋結支別
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d6
+    span:
+    - body
+    - 12081
+    - 14365
+  label: 五十五別絡病刺
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d7
+    span:
+    - body
+    - 14365
+    - 16154
+  label: 六經絡之辨刺診之法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d8
+    span:
+    - body
+    - 16154
+    - 17951
+  label: 七氣穴三百六十五
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d9
+    span:
+    - body
+    - 17951
+    - 18977
+  label: 八孫絡溪谷之應
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d10
+    span:
+    - body
+    - 18977
+    - 21923
+  label: 九氣府三百六十五
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d11
+    span:
+    - body
+    - 21923
+    - 22813
+  label: 十項腋頭面諸經之次
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d12
+    span:
+    - body
+    - 22813
+    - 23694
+  label: 十一五臟背腧
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea036_jc_007-d10.d2d13
+    span:
+    - body
+    - 23694
+    - 25308
+  label: 十二諸經標本氣街
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.h1s1
+    span:
+    - body
+    - 0
+    - 19962
+  label: 八卷
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11d2
+    span:
+    - body
+    - 2
+    - 19962
+  label: 經絡類
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d2
+    span:
+    - body
+    - 5
+    - 1422
+  label: 十三三經獨動
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d3
+    span:
+    - body
+    - 1422
+    - 1912
+  label: 十四井滎腧經合數
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d4
+    span:
+    - body
+    - 1912
+    - 2631
+  label: 十五十二原
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d5
+    span:
+    - body
+    - 2631
+    - 6025
+  label: 十六五臟五腧六腑六腧
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d6
+    span:
+    - body
+    - 6025
+    - 7040
+  label: 十七脈度
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d7
+    span:
+    - body
+    - 7040
+    - 8686
+  label: 十八骨度
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d8
+    span:
+    - body
+    - 8686
+    - 9500
+  label: 十九骨空
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d9
+    span:
+    - body
+    - 9500
+    - 10206
+  label: 二十十二經血氣表裡
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d10
+    span:
+    - body
+    - 10206
+    - 11299
+  label: 二十一諸脈髓筋血氣溪谷所屬
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d11
+    span:
+    - body
+    - 11299
+    - 11831
+  label: 二十二五臟之氣上通七竅陰陽不和乃成關格
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d12
+    span:
+    - body
+    - 11831
+    - 15067
+  label: 二十三營衛三焦
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d13
+    span:
+    - body
+    - 15067
+    - 16033
+  label: 二十四營氣運行之次
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d14
+    span:
+    - body
+    - 16033
+    - 19234
+  label: 二十五衛氣運行之次
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea036_jc_008-d11.d2d15
+    span:
+    - body
+    - 19234
+    - 19962
+  label: 二十六一萬三千五百息五十營氣脈之數
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ea036_jc_009-d12.h1s1
+    span:
+    - body
+    - 0
+    - 15542
+  label: 九卷
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3ea036_jc_009-d12d2
+    span:
+    - body
+    - 2
+    - 15542
+  label: 經絡類
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ea036_jc_009-d12.d2d2
+    span:
+    - body
+    - 5
+    - 1675
+  label: 二十七任沖督脈為病
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ea036_jc_009-d12.d2d3
+    span:
+    - body
+    - 1675
+    - 2434
+  label: 二十八蹺脈分男女
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ea036_jc_009-d12.d2d4
+    span:
+    - body
+    - 2434
+    - 4555
+  label: 二十九陰陽離合
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ea036_jc_009-d12.d2d5
+    span:
+    - body
+    - 4555
+    - 6248
+  label: 三十諸經根結開闔病刺
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ea036_jc_009-d12.d2d6
+    span:
+    - body
+    - 6248
+    - 7985
+  label: 三十一陰陽內外病生有紀
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ea036_jc_009-d12.d2d7
+    span:
+    - body
+    - 7985
+    - 9546
+  label: 三十二人之四海
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ea036_jc_009-d12.d2d8
+    span:
+    - body
+    - 9546
+    - 12785
+  label: 三十三十二經水陰陽刺灸之度
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ea036_jc_009-d12.d2d9
+    span:
+    - body
+    - 12785
+    - 14734
+  label: 三十四手足陰陽系日月
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ea036_jc_009-d12.d2d10
+    span:
+    - body
+    - 14734
+    - 15542
+  label: 三十五身形應九野天忌
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3ea036_jc_010-d13.h1s1
+    span:
+    - body
+    - 0
+    - 2846
+  label: 十卷
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3ea036_jc_010-d13d2
+    span:
+    - body
+    - 2
+    - 2846
+  label: 標本類
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ea036_jc_010-d13.d2d2
+    span:
+    - body
+    - 5
+    - 703
+  label: 一六氣標本所從不同
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3ea036_jc_010-d13.d2d3
+    span:
+    - body
+    - 703
+    - 1403
+  label: 二病有標本取有逆順
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3ea036_jc_010-d13.d2d4
+    span:
+    - body
+    - 1403
+    - 1566
+  label: 三病反其本得標之病治反其本得標之方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3ea036_jc_010-d13.d2d5
+    span:
+    - body
+    - 1566
+    - 1842
+  label: 四病有標本刺有逆從
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3ea036_jc_010-d13.d2d6
+    span:
+    - body
+    - 1842
+    - 2846
+  label: 五標本逆從治有先後
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3ea036_jc_011-d14.h1s1
+    span:
+    - body
+    - 0
+    - 3822
+  label: 十一卷
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR3ea036_jc_011-d14d2
+    span:
+    - body
+    - 3
+    - 3822
+  label: 氣味類
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3ea036_jc_011-d14.d2d2
+    span:
+    - body
+    - 6
+    - 1374
+  label: 一天食人以五氣地食人以五味
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3ea036_jc_011-d14.d2d3
+    span:
+    - body
+    - 1374
+    - 2707
+  label: 二五穀五味其走其宜其禁
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3ea036_jc_011-d14.d2d4
+    span:
+    - body
+    - 2707
+    - 3822
+  label: 三五味之走各有所病
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.h1s1
+    span:
+    - body
+    - 0
+    - 26422
+  label: 十二卷
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15d2
+    span:
+    - body
+    - 3
+    - 26422
+  label: 論治類
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d2
+    span:
+    - body
+    - 6
+    - 804
+  label: 一治病必求於本
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d3
+    span:
+    - body
+    - 804
+    - 2245
+  label: 二為治之道順而已矣
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d4
+    span:
+    - body
+    - 2245
+    - 3602
+  label: 三治有緩急方有奇偶
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d5
+    span:
+    - body
+    - 3602
+    - 6195
+  label: 四氣味方制治法逆從
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d6
+    span:
+    - body
+    - 6195
+    - 6452
+  label: 五方制君臣上下三品
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d7
+    span:
+    - body
+    - 6452
+    - 7202
+  label: 六病之中外治有先後
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d8
+    span:
+    - body
+    - 7202
+    - 8239
+  label: 七寒之而熱取之陰熱之而寒取之陽
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d9
+    span:
+    - body
+    - 8239
+    - 10538
+  label: 八邪風之至治之宜早諸變不同治法亦異
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d10
+    span:
+    - body
+    - 10538
+    - 11786
+  label: 九五方病治不同
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d11
+    span:
+    - body
+    - 11786
+    - 12235
+  label: 十形志苦樂病治不同
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d12
+    span:
+    - body
+    - 12235
+    - 12891
+  label: 十一有毒無毒制方有約必先歲氣無伐天和
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d13
+    span:
+    - body
+    - 12891
+    - 13441
+  label: 十二久病而瘠必養必和
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d14
+    span:
+    - body
+    - 13441
+    - 13639
+  label: 十三婦人重身毒之何如
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d15
+    span:
+    - body
+    - 13639
+    - 15070
+  label: 十四揆度奇恆脈色主治
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d16
+    span:
+    - body
+    - 15070
+    - 16764
+  label: 十五湯液醪醴病為本工為標
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d17
+    span:
+    - body
+    - 16764
+    - 19323
+  label: 十六祝由
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d18
+    span:
+    - body
+    - 19323
+    - 21631
+  label: 十七治之要極無失色脈治之極於一
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d19
+    span:
+    - body
+    - 21631
+    - 24415
+  label: 十八五過四德
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d20
+    span:
+    - body
+    - 24415
+    - 25699
+  label: 十九四失
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3ea036_jc_012-d15.d2d21
+    span:
+    - body
+    - 25699
+    - 26422
+  label: 二十闢療五疫
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3ea036_jc_013-d16.h1s1
+    span:
+    - body
+    - 0
+    - 25673
+  label: 十三卷
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR3ea036_jc_013-d16d2
+    span:
+    - body
+    - 3
+    - 25673
+  label: 疾病類
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ea036_jc_013-d16.d2d2
+    span:
+    - body
+    - 6
+    - 5681
+  label: 一病機
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3ea036_jc_013-d16.d2d3
+    span:
+    - body
+    - 5681
+    - 8168
+  label: 二百病始生邪分三部
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3ea036_jc_013-d16.d2d4
+    span:
+    - body
+    - 8168
+    - 9291
+  label: 三邪之中人陰陽有異
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3ea036_jc_013-d16.d2d5
+    span:
+    - body
+    - 9291
+    - 10636
+  label: 四邪變無窮
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3ea036_jc_013-d16.d2d6
+    span:
+    - body
+    - 10636
+    - 16433
+  label: 五生氣邪氣皆本於陰陽
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3ea036_jc_013-d16.d2d7
+    span:
+    - body
+    - 16433
+    - 18586
+  label: 六陰陽發病
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3ea036_jc_013-d16.d2d8
+    span:
+    - body
+    - 18586
+    - 21678
+  label: 七陰陽貴賤合病
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3ea036_jc_013-d16.d2d9
+    span:
+    - body
+    - 21678
+    - 23213
+  label: 八三陽並至其絕在腎
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3ea036_jc_013-d16.d2d10
+    span:
+    - body
+    - 23213
+    - 25673
+  label: 九三陰比類之病
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.h1s1
+    span:
+    - body
+    - 0
+    - 24116
+  label: 十四卷
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17d2
+    span:
+    - body
+    - 3
+    - 24116
+  label: 疾病類
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d2
+    span:
+    - body
+    - 6
+    - 4488
+  label: 十十二經病
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d3
+    span:
+    - body
+    - 4488
+    - 7184
+  label: 十一六經病解
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d4
+    span:
+    - body
+    - 7184
+    - 7653
+  label: 十二陽明病解
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d5
+    span:
+    - body
+    - 7653
+    - 8743
+  label: 十三太陰陽明之異
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d6
+    span:
+    - body
+    - 8743
+    - 9374
+  label: 十四五決十經
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d7
+    span:
+    - body
+    - 9374
+    - 9777
+  label: 十五八虛以候五臟
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d8
+    span:
+    - body
+    - 9777
+    - 11723
+  label: 十六邪盛則實精奪則虛
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d9
+    span:
+    - body
+    - 11723
+    - 13075
+  label: 十七五臟虛實病刺
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d10
+    span:
+    - body
+    - 13075
+    - 15188
+  label: 十八有餘有五不足有五
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d11
+    span:
+    - body
+    - 15188
+    - 16616
+  label: 十九氣血以並有者為實無者為虛
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d12
+    span:
+    - body
+    - 16616
+    - 18426
+  label: 二十陰陽虛實寒熱隨而刺之
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d13
+    span:
+    - body
+    - 18426
+    - 19333
+  label: 二十一虛實之反者病
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d14
+    span:
+    - body
+    - 19333
+    - 20891
+  label: 二十二五實五虛死
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d15
+    span:
+    - body
+    - 20891
+    - 21630
+  label: 二十三病氣一日分四時
+  type: section
+  level: 3
+- ref:
+    seq: 14
+    marker_id: KR3ea036_jc_014-d17.d2d16
+    span:
+    - body
+    - 21630
+    - 24116
+  label: 二十四五臟病氣法時
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.h1s1
+    span:
+    - body
+    - 0
+    - 29244
+  label: 十五卷
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18d2
+    span:
+    - body
+    - 3
+    - 29244
+  label: 疾病類
+  type: section
+  level: 2
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d2
+    span:
+    - body
+    - 6
+    - 2553
+  label: 二十五宣明五氣
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d3
+    span:
+    - body
+    - 2553
+    - 4171
+  label: 二十六情志九氣
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d4
+    span:
+    - body
+    - 4171
+    - 5119
+  label: 二十七八風五風四時之病
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d5
+    span:
+    - body
+    - 5119
+    - 7737
+  label: 二十八風證
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d6
+    span:
+    - body
+    - 7737
+    - 8783
+  label: 二十九風傳五臟
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d7
+    span:
+    - body
+    - 8783
+    - 9609
+  label: 三十風厥勞風
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d8
+    span:
+    - body
+    - 9609
+    - 11616
+  label: 三十一腎風風水
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d9
+    span:
+    - body
+    - 11616
+    - 11842
+  label: 三十二酒風
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d10
+    span:
+    - body
+    - 11842
+    - 12637
+  label: 三十三賊風鬼神
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d11
+    span:
+    - body
+    - 12637
+    - 14219
+  label: 三十四厥逆
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d12
+    span:
+    - body
+    - 14219
+    - 15656
+  label: 三十五十二經之厥
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d13
+    span:
+    - body
+    - 15656
+    - 16383
+  label: 三十六厥逆頭痛五有餘二不足者死
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d14
+    span:
+    - body
+    - 16383
+    - 16630
+  label: 三十七厥腰痛
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d15
+    span:
+    - body
+    - 16630
+    - 16918
+  label: 三十八厥逆之治須其氣並
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d16
+    span:
+    - body
+    - 16918
+    - 21679
+  label: 三十九傷寒
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d17
+    span:
+    - body
+    - 21679
+    - 22247
+  label: 四十兩感
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d18
+    span:
+    - body
+    - 22247
+    - 22542
+  label: 四十一溫病暑病
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d19
+    span:
+    - body
+    - 22542
+    - 22798
+  label: 四十二遺證
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d20
+    span:
+    - body
+    - 22798
+    - 23274
+  label: 四十三陰陽交
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d21
+    span:
+    - body
+    - 23274
+    - 26237
+  label: 四十四五臟熱病刺法
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d22
+    span:
+    - body
+    - 26237
+    - 27270
+  label: 四十五寒熱病骨痹肉苛
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d23
+    span:
+    - body
+    - 27270
+    - 28637
+  label: 四十六移熱移寒
+  type: section
+  level: 3
+- ref:
+    seq: 15
+    marker_id: KR3ea036_jc_015-d18.d2d24
+    span:
+    - body
+    - 28637
+    - 29244
+  label: 四十七乳子病熱死生
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.h1s1
+    span:
+    - body
+    - 0
+    - 20372
+  label: 十六卷
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19d2
+    span:
+    - body
+    - 3
+    - 20372
+  label: 疾病類
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d2
+    span:
+    - body
+    - 6
+    - 4157
+  label: 四十八痎瘧
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d3
+    span:
+    - body
+    - 4157
+    - 5849
+  label: 四十九又論瘧
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d4
+    span:
+    - body
+    - 5849
+    - 8526
+  label: 五十諸經瘧刺
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d5
+    span:
+    - body
+    - 8526
+    - 8934
+  label: 五十一如瘧證
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d6
+    span:
+    - body
+    - 8934
+    - 10784
+  label: 五十二咳證
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d7
+    span:
+    - body
+    - 10784
+    - 11344
+  label: 五十三動靜勇怯喘汗出於五臟
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d8
+    span:
+    - body
+    - 11344
+    - 11599
+  label: 五十四熱食汗出
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d9
+    span:
+    - body
+    - 11599
+    - 12021
+  label: 五十五鼓脹
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d10
+    span:
+    - body
+    - 12021
+    - 15043
+  label: 五十六臟腑諸脹
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d11
+    span:
+    - body
+    - 15043
+    - 16177
+  label: 五十七水脹膚脹鼓脹腸覃石瘕石水
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d12
+    span:
+    - body
+    - 16177
+    - 17611
+  label: 五十八五癃津液別
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d13
+    span:
+    - body
+    - 17611
+    - 17942
+  label: 五十九風水黃疸之辨
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d14
+    span:
+    - body
+    - 17942
+    - 19865
+  label: 六十消癉熱中
+  type: section
+  level: 3
+- ref:
+    seq: 16
+    marker_id: KR3ea036_jc_016-d19.d2d15
+    span:
+    - body
+    - 19865
+    - 20372
+  label: 六十一脾癉膽癉
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.h1s1
+    span:
+    - body
+    - 0
+    - 21235
+  label: 十七卷
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20d2
+    span:
+    - body
+    - 3
+    - 21235
+  label: 疾病類
+  type: section
+  level: 2
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d2
+    span:
+    - body
+    - 6
+    - 2145
+  label: 六十二胎孕
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d3
+    span:
+    - body
+    - 2145
+    - 3034
+  label: 六十三血枯
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d4
+    span:
+    - body
+    - 3034
+    - 3449
+  label: 六十四陽厥怒狂
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d5
+    span:
+    - body
+    - 3449
+    - 3773
+  label: 六十五癲疾
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d6
+    span:
+    - body
+    - 3773
+    - 5866
+  label: 六十六諸卒痛
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d7
+    span:
+    - body
+    - 5866
+    - 8335
+  label: 六十七痹證
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d8
+    span:
+    - body
+    - 8335
+    - 9195
+  label: 六十八周痹眾痹之刺
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d9
+    span:
+    - body
+    - 9195
+    - 12018
+  label: 六十九十二經筋痹刺
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d10
+    span:
+    - body
+    - 12018
+    - 13324
+  label: 七十六經痹疝
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d11
+    span:
+    - body
+    - 13324
+    - 15182
+  label: 七十一痿證
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d12
+    span:
+    - body
+    - 15182
+    - 17703
+  label: 七十二腸澼
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d13
+    span:
+    - body
+    - 17703
+    - 18401
+  label: 七十三伏梁
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d14
+    span:
+    - body
+    - 18401
+    - 18681
+  label: 七十四息積
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d15
+    span:
+    - body
+    - 18681
+    - 18850
+  label: 七十五疹筋
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d16
+    span:
+    - body
+    - 18850
+    - 20528
+  label: 七十六風邪五變
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d17
+    span:
+    - body
+    - 20528
+    - 20799
+  label: 七十七病成而變
+  type: section
+  level: 3
+- ref:
+    seq: 17
+    marker_id: KR3ea036_jc_017-d20.d2d18
+    span:
+    - body
+    - 20799
+    - 21235
+  label: 七十八雜病所由
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.h1s1
+    span:
+    - body
+    - 0
+    - 20154
+  label: 十八卷
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21d2
+    span:
+    - body
+    - 3
+    - 20154
+  label: 疾病類
+  type: section
+  level: 2
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d2
+    span:
+    - body
+    - 6
+    - 3139
+  label: 七十九口問十二邪之刺
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d3
+    span:
+    - body
+    - 3139
+    - 4516
+  label: 八十涕淚
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d4
+    span:
+    - body
+    - 4516
+    - 5709
+  label: 八十一神亂則惑善忘飢不嗜食
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d5
+    span:
+    - body
+    - 5709
+    - 6530
+  label: 八十二不得臥
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d6
+    span:
+    - body
+    - 6530
+    - 8347
+  label: 八十三不臥多臥
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d7
+    span:
+    - body
+    - 8347
+    - 9315
+  label: 八十四陰陽之逆厥而為夢
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d8
+    span:
+    - body
+    - 9315
+    - 10493
+  label: 八十五夢寐
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d9
+    span:
+    - body
+    - 10493
+    - 12737
+  label: 八十六癰疽
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d10
+    span:
+    - body
+    - 12737
+    - 12992
+  label: 八十七風寒癰腫
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d11
+    span:
+    - body
+    - 12992
+    - 13326
+  label: 八十八胃脘癰頸癰
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d12
+    span:
+    - body
+    - 13326
+    - 13998
+  label: 八十九癰疽五逆
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d13
+    span:
+    - body
+    - 13998
+    - 14608
+  label: 九十瘰癧
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d14
+    span:
+    - body
+    - 14608
+    - 15199
+  label: 九十一失守失強者死
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d15
+    span:
+    - body
+    - 15199
+    - 15736
+  label: 九十二五逆緩急
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d16
+    span:
+    - body
+    - 15736
+    - 15903
+  label: 九十三風痹死證
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d17
+    span:
+    - body
+    - 15903
+    - 17963
+  label: 九十四病傳死期
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d18
+    span:
+    - body
+    - 17963
+    - 18647
+  label: 九十五陰陽氣絕死期
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d19
+    span:
+    - body
+    - 18647
+    - 19283
+  label: 九十六四時病死期
+  type: section
+  level: 3
+- ref:
+    seq: 18
+    marker_id: KR3ea036_jc_018-d21.d2d20
+    span:
+    - body
+    - 19283
+    - 20154
+  label: 九十七十二經終
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.h1s1
+    span:
+    - body
+    - 0
+    - 22495
+  label: 十九卷
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22d2
+    span:
+    - body
+    - 3
+    - 22495
+  label: 針刺類
+  type: section
+  level: 2
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d2
+    span:
+    - body
+    - 6
+    - 1208
+  label: 一九針之要
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d3
+    span:
+    - body
+    - 1208
+    - 3224
+  label: 二九針
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d4
+    span:
+    - body
+    - 3224
+    - 3792
+  label: 三九針之義應天人
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d5
+    span:
+    - body
+    - 3792
+    - 4248
+  label: 四九針之宜各有所為
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d6
+    span:
+    - body
+    - 4248
+    - 5318
+  label: 五九變十二節
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d7
+    span:
+    - body
+    - 5318
+    - 6073
+  label: 六三刺淺深五刺五臟
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d8
+    span:
+    - body
+    - 6073
+    - 8346
+  label: 七用針虛實補瀉
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d9
+    span:
+    - body
+    - 8346
+    - 8939
+  label: 八陰陽虛實補瀉先後
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d10
+    span:
+    - body
+    - 8939
+    - 11315
+  label: 九寶命全形必先治神五虛勿近五實勿遠
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d11
+    span:
+    - body
+    - 11315
+    - 13255
+  label: 十九針推論
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d12
+    span:
+    - body
+    - 13255
+    - 13828
+  label: 十一官能
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d13
+    span:
+    - body
+    - 13828
+    - 14551
+  label: 十二內外揣
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d14
+    span:
+    - body
+    - 14551
+    - 17124
+  label: 十三八正神明瀉方補圓
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d15
+    span:
+    - body
+    - 17124
+    - 19686
+  label: 十四經脈應天地呼吸分補瀉
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d16
+    span:
+    - body
+    - 19686
+    - 20971
+  label: 十五候氣察三部九候
+  type: section
+  level: 3
+- ref:
+    seq: 19
+    marker_id: KR3ea036_jc_019-d22.d2d17
+    span:
+    - body
+    - 20971
+    - 22495
+  label: 十六候氣
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.h1s1
+    span:
+    - body
+    - 0
+    - 22254
+  label: 二十卷
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23d2
+    span:
+    - body
+    - 3
+    - 22254
+  label: 針刺類
+  type: section
+  level: 2
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d2
+    span:
+    - body
+    - 6
+    - 995
+  label: 十七五變五輸刺應五時
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d3
+    span:
+    - body
+    - 995
+    - 2597
+  label: 十八四時之刺
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d4
+    span:
+    - body
+    - 2597
+    - 5308
+  label: 十九刺分四時逆則為害
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d5
+    span:
+    - body
+    - 5308
+    - 7250
+  label: 二十肥瘦嬰壯逆順之刺
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d6
+    span:
+    - body
+    - 7250
+    - 8033
+  label: 二十一血絡之刺其應有異
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d7
+    span:
+    - body
+    - 8033
+    - 8670
+  label: 二十二行針血氣六不同
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d8
+    span:
+    - body
+    - 8670
+    - 10565
+  label: 二十三持針縱舍屈折少陰無俞
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d9
+    span:
+    - body
+    - 10565
+    - 12095
+  label: 二十四六腑之病取之於合
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d10
+    span:
+    - body
+    - 12095
+    - 12839
+  label: 二十五邪在五臟之刺
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d11
+    span:
+    - body
+    - 12839
+    - 13802
+  label: 二十六衛氣失常皮肉氣血筋骨之刺
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d12
+    span:
+    - body
+    - 13802
+    - 14792
+  label: 二十七五亂之刺
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d13
+    span:
+    - body
+    - 14792
+    - 16760
+  label: 二十八四盛關格之刺
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d14
+    span:
+    - body
+    - 16760
+    - 18621
+  label: 二十九約方關格之刺
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ea036_jc_020-d23.d2d15
+    span:
+    - body
+    - 18621
+    - 22254
+  label: 三十繆刺巨刺
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.h1s1
+    span:
+    - body
+    - 0
+    - 21529
+  label: 二十一卷
+  type: section
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24d2
+    span:
+    - body
+    - 4
+    - 21529
+  label: 針刺類
+  type: section
+  level: 2
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d2
+    span:
+    - body
+    - 7
+    - 1290
+  label: 三十一陰陽形氣外內易難
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d3
+    span:
+    - body
+    - 1290
+    - 2087
+  label: 三十二刺有三變營衛寒痹
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d4
+    span:
+    - body
+    - 2087
+    - 3598
+  label: 三十三刺有五節
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d5
+    span:
+    - body
+    - 3598
+    - 4439
+  label: 三十四五邪之刺
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d6
+    span:
+    - body
+    - 4439
+    - 5876
+  label: 三十五解結推引
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d7
+    span:
+    - body
+    - 5876
+    - 6981
+  label: 三十六刺諸風
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d8
+    span:
+    - body
+    - 6981
+    - 9068
+  label: 三十七刺灸癲狂
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d9
+    span:
+    - body
+    - 9068
+    - 10804
+  label: 三十八腎主水水俞五十七穴
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d10
+    span:
+    - body
+    - 10804
+    - 11402
+  label: 三十九熱病五十九俞
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d11
+    span:
+    - body
+    - 11402
+    - 15323
+  label: 四十諸熱病死生刺法
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d12
+    span:
+    - body
+    - 15323
+    - 15894
+  label: 四十一刺寒熱
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d13
+    span:
+    - body
+    - 15894
+    - 16369
+  label: 四十二灸寒熱
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d14
+    span:
+    - body
+    - 16369
+    - 17118
+  label: 四十三刺頭痛
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d15
+    span:
+    - body
+    - 17118
+    - 19458
+  label: 四十四刺頭項七竅病
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d16
+    span:
+    - body
+    - 19458
+    - 20163
+  label: 四十五卒然失音之刺
+  type: section
+  level: 3
+- ref:
+    seq: 21
+    marker_id: KR3ea036_jc_021-d24.d2d17
+    span:
+    - body
+    - 20163
+    - 21529
+  label: 四十六刺心痛並蟲瘕蛟蛕
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.h1s1
+    span:
+    - body
+    - 0
+    - 21649
+  label: 二十二卷
+  type: section
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25d2
+    span:
+    - body
+    - 4
+    - 21649
+  label: 針刺類
+  type: section
+  level: 2
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d2
+    span:
+    - body
+    - 7
+    - 2326
+  label: 四十七刺胸背腹病
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d3
+    span:
+    - body
+    - 2326
+    - 3346
+  label: 四十八上膈下膈蟲癰之刺
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d4
+    span:
+    - body
+    - 3346
+    - 6264
+  label: 四十九刺腰痛
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d5
+    span:
+    - body
+    - 6264
+    - 8426
+  label: 五十刺厥痹
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d6
+    span:
+    - body
+    - 8426
+    - 9335
+  label: 五十一刺四肢病
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d7
+    span:
+    - body
+    - 9335
+    - 9728
+  label: 五十二久病可刺
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d8
+    span:
+    - body
+    - 9728
+    - 11370
+  label: 五十三刺諸病諸痛
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d9
+    span:
+    - body
+    - 11370
+    - 12202
+  label: 五十四刺癰疽
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d10
+    span:
+    - body
+    - 12202
+    - 12691
+  label: 五十五冬月少針非癰疽之謂
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d11
+    span:
+    - body
+    - 12691
+    - 14113
+  label: 五十六貴賤逆順
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d12
+    span:
+    - body
+    - 14113
+    - 14824
+  label: 五十七刺有大約須明逆順
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d13
+    span:
+    - body
+    - 14824
+    - 15438
+  label: 五十八五禁五奪五過五逆九宜
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d14
+    span:
+    - body
+    - 15438
+    - 16249
+  label: 五十九針分三氣失宜為害
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d15
+    span:
+    - body
+    - 16249
+    - 16866
+  label: 六十用針先診反治為害
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d16
+    span:
+    - body
+    - 16866
+    - 17857
+  label: 六十一勿迎五里能殺生人
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d17
+    span:
+    - body
+    - 17857
+    - 18399
+  label: 六十二得氣失氣在十二禁
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d18
+    span:
+    - body
+    - 18399
+    - 19418
+  label: 六十三刺禁
+  type: section
+  level: 3
+- ref:
+    seq: 22
+    marker_id: KR3ea036_jc_022-d25.d2d19
+    span:
+    - body
+    - 19418
+    - 21649
+  label: 六十四刺害
+  type: section
+  level: 3
+- ref:
+    seq: 23
+    marker_id: KR3ea036_jc_023-d26.h1s1
+    span:
+    - body
+    - 0
+    - 20286
+  label: 二十三卷
+  type: section
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR3ea036_jc_023-d26d2
+    span:
+    - body
+    - 4
+    - 20286
+  label: 運氣類
+  type: section
+  level: 2
+- ref:
+    seq: 23
+    marker_id: KR3ea036_jc_023-d26.d2d2
+    span:
+    - body
+    - 7
+    - 5522
+  label: 一六六九九以正天度而歲氣立
+  type: section
+  level: 3
+- ref:
+    seq: 23
+    marker_id: KR3ea036_jc_023-d26.d2d3
+    span:
+    - body
+    - 5522
+    - 6697
+  label: 二氣淫氣迫求其治也
+  type: section
+  level: 3
+- ref:
+    seq: 23
+    marker_id: KR3ea036_jc_023-d26.d2d4
+    span:
+    - body
+    - 6697
+    - 12493
+  label: 三天元紀
+  type: section
+  level: 3
+- ref:
+    seq: 23
+    marker_id: KR3ea036_jc_023-d26.d2d5
+    span:
+    - body
+    - 12493
+    - 15070
+  label: 四五運六氣上下之應
+  type: section
+  level: 3
+- ref:
+    seq: 23
+    marker_id: KR3ea036_jc_023-d26.d2d6
+    span:
+    - body
+    - 15070
+    - 16934
+  label: 五南政北政陰陽交尺寸反
+  type: section
+  level: 3
+- ref:
+    seq: 23
+    marker_id: KR3ea036_jc_023-d26.d2d7
+    span:
+    - body
+    - 16934
+    - 20286
+  label: 六天地六六之節標本之應亢則害承乃制
+  type: section
+  level: 3
+- ref:
+    seq: 24
+    marker_id: KR3ea036_jc_024-d27.h1s1
+    span:
+    - body
+    - 0
+    - 19158
+  label: 二十四卷
+  type: section
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR3ea036_jc_024-d27d2
+    span:
+    - body
+    - 4
+    - 19158
+  label: 運氣類
+  type: section
+  level: 2
+- ref:
+    seq: 24
+    marker_id: KR3ea036_jc_024-d27.d2d2
+    span:
+    - body
+    - 7
+    - 1879
+  label: 七天符歲會
+  type: section
+  level: 3
+- ref:
+    seq: 24
+    marker_id: KR3ea036_jc_024-d27.d2d3
+    span:
+    - body
+    - 1879
+    - 3888
+  label: 八六步四周三合會同子甲相合命曰歲立
+  type: section
+  level: 3
+- ref:
+    seq: 24
+    marker_id: KR3ea036_jc_024-d27.d2d4
+    span:
+    - body
+    - 3888
+    - 7995
+  label: 九上下升降氣有初中神機氣立生死為用
+  type: section
+  level: 3
+- ref:
+    seq: 24
+    marker_id: KR3ea036_jc_024-d27.d2d5
+    span:
+    - body
+    - 7995
+    - 16673
+  label: 十五運太過不及下應民病上應五星德化政令災變異候
+  type: section
+  level: 3
+- ref:
+    seq: 24
+    marker_id: KR3ea036_jc_024-d27.d2d6
+    span:
+    - body
+    - 16673
+    - 18596
+  label: 十一五星之應
+  type: section
+  level: 3
+- ref:
+    seq: 24
+    marker_id: KR3ea036_jc_024-d27.d2d7
+    span:
+    - body
+    - 18596
+    - 19158
+  label: 十二德化政令不能相過
+  type: section
+  level: 3
+- ref:
+    seq: 25
+    marker_id: KR3ea036_jc_025-d28.h1s1
+    span:
+    - body
+    - 0
+    - 16114
+  label: 二十五卷
+  type: section
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR3ea036_jc_025-d28d2
+    span:
+    - body
+    - 4
+    - 16114
+  label: 運氣類
+  type: section
+  level: 2
+- ref:
+    seq: 25
+    marker_id: KR3ea036_jc_025-d28.d2d2
+    span:
+    - body
+    - 7
+    - 8385
+  label: 十三五運三氣之紀物生之應
+  type: section
+  level: 3
+- ref:
+    seq: 25
+    marker_id: KR3ea036_jc_025-d28.d2d3
+    span:
+    - body
+    - 8385
+    - 11824
+  label: 十四天氣地氣制有所從
+  type: section
+  level: 3
+- ref:
+    seq: 25
+    marker_id: KR3ea036_jc_025-d28.d2d4
+    span:
+    - body
+    - 11824
+    - 13669
+  label: 十五歲有胎孕不育根有神機氣立
+  type: section
+  level: 3
+- ref:
+    seq: 25
+    marker_id: KR3ea036_jc_025-d28.d2d5
+    span:
+    - body
+    - 13669
+    - 16114
+  label: 十六天不足西北地不滿東南陰陽高下壽夭治法
+  type: section
+  level: 3
+- ref:
+    seq: 26
+    marker_id: KR3ea036_jc_026-d29.h1s1
+    span:
+    - body
+    - 0
+    - 29235
+  label: 二十六卷
+  type: section
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR3ea036_jc_026-d29d2
+    span:
+    - body
+    - 4
+    - 29235
+  label: 運氣類
+  type: section
+  level: 2
+- ref:
+    seq: 26
+    marker_id: KR3ea036_jc_026-d29.d2d2
+    span:
+    - body
+    - 7
+    - 16719
+  label: 十七六十年運氣病治之紀
+  type: section
+  level: 3
+- ref:
+    seq: 26
+    marker_id: KR3ea036_jc_026-d29.d2d3
+    span:
+    - body
+    - 16719
+    - 17765
+  label: 十八至有先後行有位次
+  type: section
+  level: 3
+- ref:
+    seq: 26
+    marker_id: KR3ea036_jc_026-d29.d2d4
+    span:
+    - body
+    - 17765
+    - 18354
+  label: 十九數有終始氣有同化
+  type: section
+  level: 3
+- ref:
+    seq: 26
+    marker_id: KR3ea036_jc_026-d29.d2d5
+    span:
+    - body
+    - 18354
+    - 19830
+  label: 二十用寒遠寒用熱遠熱
+  type: section
+  level: 3
+- ref:
+    seq: 26
+    marker_id: KR3ea036_jc_026-d29.d2d6
+    span:
+    - body
+    - 19830
+    - 23650
+  label: 二十一六氣正紀十二變
+  type: section
+  level: 3
+- ref:
+    seq: 26
+    marker_id: KR3ea036_jc_026-d29.d2d7
+    span:
+    - body
+    - 23650
+    - 24363
+  label: 二十二上下盈虛
+  type: section
+  level: 3
+- ref:
+    seq: 26
+    marker_id: KR3ea036_jc_026-d29.d2d8
+    span:
+    - body
+    - 24363
+    - 29235
+  label: 二十三五郁之發之治
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.h1s1
+    span:
+    - body
+    - 0
+    - 22673
+  label: 二十七卷
+  type: section
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30d2
+    span:
+    - body
+    - 4
+    - 22673
+  label: 運氣
+  type: section
+  level: 2
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d2
+    span:
+    - body
+    - 6
+    - 2939
+  label: 二十四六氣之化分司天地主歲紀歲間氣紀步少陰不司氣化
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d3
+    span:
+    - body
+    - 2939
+    - 6538
+  label: 二十五天地淫勝病治
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d4
+    span:
+    - body
+    - 6538
+    - 7416
+  label: 二十六邪氣反勝之治
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d5
+    span:
+    - body
+    - 7416
+    - 8984
+  label: 二十七六氣相勝病治
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d6
+    span:
+    - body
+    - 8984
+    - 11782
+  label: 二十八六氣之復病治
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d7
+    span:
+    - body
+    - 11782
+    - 13011
+  label: 二十九天樞上下勝復有常
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d8
+    span:
+    - body
+    - 13011
+    - 15627
+  label: 三十客主勝而無復病治各有正味
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d9
+    span:
+    - body
+    - 15627
+    - 16477
+  label: 三十一六氣之勝五臟受邪脈應
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d10
+    span:
+    - body
+    - 16477
+    - 17463
+  label: 三十二勝復早晏脈應
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d11
+    span:
+    - body
+    - 17463
+    - 18101
+  label: 三十三三陰三陽幽明分至
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d12
+    span:
+    - body
+    - 18101
+    - 18467
+  label: 三十四六氣補瀉用有先後
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d13
+    span:
+    - body
+    - 18467
+    - 20885
+  label: 三十五九宮八風
+  type: section
+  level: 3
+- ref:
+    seq: 27
+    marker_id: KR3ea036_jc_027-d30.d2d14
+    span:
+    - body
+    - 20885
+    - 22673
+  label: 三十六賊風邪氣乘虛傷人
+  type: section
+  level: 3
+- ref:
+    seq: 28
+    marker_id: KR3ea036_jc_028-d31.h1s1
+    span:
+    - body
+    - 0
+    - 20973
+  label: 二十八卷
+  type: section
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR3ea036_jc_028-d31d2
+    span:
+    - body
+    - 4
+    - 20973
+  label: 運氣類
+  type: section
+  level: 2
+- ref:
+    seq: 28
+    marker_id: KR3ea036_jc_028-d31.d2d2
+    span:
+    - body
+    - 7
+    - 1881
+  label: 三十七升降不前須窮刺法
+  type: section
+  level: 3
+- ref:
+    seq: 28
+    marker_id: KR3ea036_jc_028-d31.d2d3
+    span:
+    - body
+    - 1881
+    - 5352
+  label: 三十八升降不前氣變民病之異
+  type: section
+  level: 3
+- ref:
+    seq: 28
+    marker_id: KR3ea036_jc_028-d31.d2d4
+    span:
+    - body
+    - 5352
+    - 6619
+  label: 三十九司天不遷正不退位之刺
+  type: section
+  level: 3
+- ref:
+    seq: 28
+    marker_id: KR3ea036_jc_028-d31.d2d5
+    span:
+    - body
+    - 6619
+    - 8054
+  label: 四十不遷正退位氣變民病之異
+  type: section
+  level: 3
+- ref:
+    seq: 28
+    marker_id: KR3ea036_jc_028-d31.d2d6
+    span:
+    - body
+    - 8054
+    - 13443
+  label: 四十一剛柔失守三年化疫之刺
+  type: section
+  level: 3
+- ref:
+    seq: 28
+    marker_id: KR3ea036_jc_028-d31.d2d7
+    span:
+    - body
+    - 13443
+    - 16198
+  label: 四十二剛柔失守之義
+  type: section
+  level: 3
+- ref:
+    seq: 28
+    marker_id: KR3ea036_jc_028-d31.d2d8
+    span:
+    - body
+    - 16198
+    - 19291
+  label: 四十三十二臟神失守位邪鬼外干之刺
+  type: section
+  level: 3
+- ref:
+    seq: 28
+    marker_id: KR3ea036_jc_028-d31.d2d9
+    span:
+    - body
+    - 19291
+    - 20973
+  label: 四十四神失守位邪鬼外干之義
+  type: section
+  level: 3
+- ref:
+    seq: 29
+    marker_id: KR3ea036_jc_029-d32.h1s1
+    span:
+    - body
+    - 0
+    - 13377
+  label: 二十九卷
+  type: section
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR3ea036_jc_029-d32d2
+    span:
+    - body
+    - 4
+    - 13377
+  label: 會通類
+  type: section
+  level: 2
+- ref:
+    seq: 29
+    marker_id: KR3ea036_jc_029-d32.d2d2
+    span:
+    - body
+    - 7
+    - 646
+  label: 一攝生
+  type: section
+  level: 3
+- ref:
+    seq: 29
+    marker_id: KR3ea036_jc_029-d32.d2d3
+    span:
+    - body
+    - 646
+    - 2988
+  label: 二陰陽五行
+  type: section
+  level: 3
+- ref:
+    seq: 29
+    marker_id: KR3ea036_jc_029-d32.d2d4
+    span:
+    - body
+    - 2988
+    - 6011
+  label: 三藏象
+  type: section
+  level: 3
+- ref:
+    seq: 29
+    marker_id: KR3ea036_jc_029-d32.d2d5
+    span:
+    - body
+    - 6011
+    - 8887
+  label: 四脈色
+  type: section
+  level: 3
+- ref:
+    seq: 29
+    marker_id: KR3ea036_jc_029-d32.d2d6
+    span:
+    - body
+    - 8887
+    - 13082
+  label: 五經絡
+  type: section
+  level: 3
+- ref:
+    seq: 29
+    marker_id: KR3ea036_jc_029-d32.d2d7
+    span:
+    - body
+    - 13082
+    - 13377
+  label: 六標本
+  type: section
+  level: 3
+- ref:
+    seq: 30
+    marker_id: KR3ea036_jc_030-d33.h1s1
+    span:
+    - body
+    - 0
+    - 13356
+  label: 三十卷
+  type: section
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR3ea036_jc_030-d33d2
+    span:
+    - body
+    - 3
+    - 13356
+  label: 會通類
+  type: section
+  level: 2
+- ref:
+    seq: 30
+    marker_id: KR3ea036_jc_030-d33.d2d2
+    span:
+    - body
+    - 6
+    - 1826
+  label: 七氣味
+  type: section
+  level: 3
+- ref:
+    seq: 30
+    marker_id: KR3ea036_jc_030-d33.d2d3
+    span:
+    - body
+    - 1826
+    - 4721
+  label: 八論治
+  type: section
+  level: 3
+- ref:
+    seq: 30
+    marker_id: KR3ea036_jc_030-d33.d2d4
+    span:
+    - body
+    - 4721
+    - 7279
+  label: 九針灸
+  type: section
+  level: 3
+- ref:
+    seq: 30
+    marker_id: KR3ea036_jc_030-d33.d2d5
+    span:
+    - body
+    - 7279
+    - 9144
+  label: 十運氣
+  type: section
+  level: 3
+- ref:
+    seq: 30
+    marker_id: KR3ea036_jc_030-d33.d2d6
+    span:
+    - body
+    - 9144
+    - 13356
+  label: 十一奇恆
+  type: section
+  level: 3
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.h1s1
+    span:
+    - body
+    - 0
+    - 10820
+  label: 三十一卷
+  type: section
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34d2
+    span:
+    - body
+    - 4
+    - 10820
+  label: 會通類
+  type: section
+  level: 2
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2d2
+    span:
+    - body
+    - 7
+    - 10820
+  label: 十二疾病上
+  type: section
+  level: 3
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d4
+    span:
+    - body
+    - 48
+    - 1266
+  label: 一陰陽病
+  type: section
+  level: 4
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d5
+    span:
+    - body
+    - 1266
+    - 3609
+  label: 二經絡臟腑病
+  type: section
+  level: 4
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d6
+    span:
+    - body
+    - 3609
+    - 4825
+  label: 三時氣病
+  type: section
+  level: 4
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d7
+    span:
+    - body
+    - 4825
+    - 5885
+  label: 四虛實病
+  type: section
+  level: 4
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d8
+    span:
+    - body
+    - 5885
+    - 6752
+  label: 五氣血津液病
+  type: section
+  level: 4
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d9
+    span:
+    - body
+    - 6752
+    - 8265
+  label: 六情志病
+  type: section
+  level: 4
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d10
+    span:
+    - body
+    - 8265
+    - 8432
+  label: 七頭項病
+  type: section
+  level: 4
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d11
+    span:
+    - body
+    - 8432
+    - 9203
+  label: 八七竅病
+  type: section
+  level: 4
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d12
+    span:
+    - body
+    - 9203
+    - 9563
+  label: 九胸脅腰背病
+  type: section
+  level: 4
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d13
+    span:
+    - body
+    - 9563
+    - 9907
+  label: 十皮毛筋骨病
+  type: section
+  level: 4
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d14
+    span:
+    - body
+    - 9907
+    - 10270
+  label: 十一四肢病
+  type: section
+  level: 4
+- ref:
+    seq: 31
+    marker_id: KR3ea036_jc_031-d34.d2.d2d15
+    span:
+    - body
+    - 10270
+    - 10820
+  label: 十二陰病
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.h1s1
+    span:
+    - body
+    - 0
+    - 10473
+  label: 三十二卷
+  type: section
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35d2
+    span:
+    - body
+    - 4
+    - 10473
+  label: 會通類
+  type: section
+  level: 2
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2d2
+    span:
+    - body
+    - 7
+    - 10473
+  label: 十三疾病下
+  type: section
+  level: 3
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d2
+    span:
+    - body
+    - 12
+    - 352
+  label: 十三風證
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d3
+    span:
+    - body
+    - 352
+    - 1389
+  label: 十四寒熱病
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d4
+    span:
+    - body
+    - 1389
+    - 1504
+  label: 十五傷寒
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d5
+    span:
+    - body
+    - 1504
+    - 2202
+  label: 十六喘咳嘔噦
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d6
+    span:
+    - body
+    - 2202
+    - 3124
+  label: 十七腫脹
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d7
+    span:
+    - body
+    - 3124
+    - 3521
+  label: 十八諸痛
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d8
+    span:
+    - body
+    - 3521
+    - 3936
+  label: 十九積聚癥瘕
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d9
+    span:
+    - body
+    - 3936
+    - 4257
+  label: 二十癲狂驚癇
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d10
+    span:
+    - body
+    - 4257
+    - 4648
+  label: 二十一消隔
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d11
+    span:
+    - body
+    - 4648
+    - 4739
+  label: 二十二胎孕
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d12
+    span:
+    - body
+    - 4739
+    - 5868
+  label: 二十三厥痹痿證
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d13
+    span:
+    - body
+    - 5868
+    - 6518
+  label: 二十四汗證
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d14
+    span:
+    - body
+    - 6518
+    - 6684
+  label: 二十五臥證
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d15
+    span:
+    - body
+    - 6684
+    - 7243
+  label: 二十六疝證
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d16
+    span:
+    - body
+    - 7243
+    - 7769
+  label: 二十七腸澼泄瀉
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d17
+    span:
+    - body
+    - 7769
+    - 8162
+  label: 二十八癰腫
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d18
+    span:
+    - body
+    - 8162
+    - 9264
+  label: 二十九雜病
+  type: section
+  level: 4
+- ref:
+    seq: 32
+    marker_id: KR3ea036_jc_032-d35.d2.d2d19
+    span:
+    - body
+    - 9264
+    - 10473
+  label: 三十死證
+  type: section
+  level: 4
+hash: sha256:cd4fa8ce4b12228bf64876fc7fe92e7bd5f3f1109ca38e0ed4bbbf6556ef1314
