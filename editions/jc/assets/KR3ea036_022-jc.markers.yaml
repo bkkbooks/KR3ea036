@@ -8580,6 +8580,7 @@ markers:
   - {type: 'tls:seg-end', offset: 18428, content: '', id: KR3ea036_jc_022-d25.d2.d18.p4s3_end, seg_type: comm}
   - {type: 'tls:seg', offset: 18428, content: '', id: KR3ea036_jc_022-d25.d2.d18.p4s4}
   - {type: punctuation, offset: 18428, content: ), id: KR3ea036_jc_022-bkkpn4330}
+  - {type: 'voice:problem', offset: 18428, length: 0, id: KR3ea036_jc_022-bkkvprob1, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 18428 with no matching '('}
   - {type: punctuation, offset: 18432, content: ：, id: KR3ea036_jc_022-bkkpn4331}
   - {type: 'tls:seg', offset: 18432, content: '', id: KR3ea036_jc_022-d25.d2.d18.p4s5}
   - {type: punctuation, offset: 18436, content: ，, id: KR3ea036_jc_022-bkkpn4332}
@@ -10195,4 +10196,4 @@ markers:
   - {type: 'tls:seg-end', offset: 21649, content: '', id: KR3ea036_jc_022-d25.d2.d19.p4s465_end, seg_type: comm}
   - {type: xml-element, offset: 21649, content: '', id: KR3ea036_jc_022-d25.d2.d19p4_end, name: p, role: close, attrs: {'xml:id': KR3ea036_jc_022-d25.d2.d19p4}}
   back: []
-hash: sha256:3c782cd950813e9d61718c34270690ebae9aa7c57b38d13b75e54ea01e605981
+hash: sha256:0d1484266119625cbded9de589886a741e6c397c5dd5efad551d67b629b22480
