@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ea036_000-jc.yaml, hash: 'sha256:e1e15b573e5c162859b6c501c286e8be54cab3c8890f2469aa0785e8f4a8243c'}
+  - {seq: 0, filename: KR3ea036_000-jc.yaml, hash: 'sha256:67265544581958c9cb358b1c16b7bd63147aa72cb49bb3163fdce7d270125a12'}
   - {seq: 1, filename: KR3ea036_001-jc.yaml, hash: 'sha256:66cc13af405ba7fdfaab8e4998b4b692a3fa82a455f2d30deb362f00d9a9a3a9'}
   - {seq: 2, filename: KR3ea036_002-jc.yaml, hash: 'sha256:a83847cbf1cf0f52286e935d242ecf96cec2c087faed3c1acb54fc41cda4abcd'}
   - {seq: 3, filename: KR3ea036_003-jc.yaml, hash: 'sha256:038f60543ed7d614f2609f446a102527d64780e68af1cc3d317406da91f1ae1a'}
@@ -51,7 +51,7 @@ assets:
   - {seq: 31, filename: KR3ea036_031-jc.yaml, hash: 'sha256:53452ce082921eeb562702fe585b5eb2beb25ad8651cb881c012e90362ade2dc'}
   - {seq: 32, filename: KR3ea036_032-jc.yaml, hash: 'sha256:a469d38d402264f1510cc124778422761ccbddd4653001784d01f8c905be1fd8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ea036_000-jc.markers.yaml, hash: 'sha256:e1f18a3a0388a06994084a0b049fb172487b5d44038bbe2a8633ed4a9210f4ed'}
+  - {seq: 0, role: markers, filename: assets/KR3ea036_000-jc.markers.yaml, hash: 'sha256:8e91d393c5800677b914a1819b3855426ab51a8eb331b89f256fa0ca359c76d6'}
   - {seq: 1, role: markers, filename: assets/KR3ea036_001-jc.markers.yaml, hash: 'sha256:5db65c7aba3032b1cac1ba274f27e519cd774b7d264b1f31c0cd8ecf6b7927a6'}
   - {seq: 2, role: markers, filename: assets/KR3ea036_002-jc.markers.yaml, hash: 'sha256:059415f82fc86a4604de71285ebed33355197453d0c31024462cddfaf3745daa'}
   - {seq: 3, role: markers, filename: assets/KR3ea036_003-jc.markers.yaml, hash: 'sha256:8a87fe975044cb22f1040e4ff2e0bf748557af42ed3dc4c21877e729a11bf381'}
@@ -89,7 +89,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ea036_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 1791
   label: 序
@@ -99,7 +99,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ea036_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 1791
     - 3364
   label: 序
@@ -4665,4 +4665,4 @@ table_of_contents:
   label: 三十死證
   type: section
   level: 4
-hash: sha256:5ad21167cc54a5fdf620254173b0f6be680e0b8e4d00018670ccd71ba7250787
+hash: sha256:b1138a6f24b073dd9b88f6c7a8b1a9dec93be49ad5f110b4380da3ca1ed538d0

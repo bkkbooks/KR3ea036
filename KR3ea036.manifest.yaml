@@ -17,7 +17,7 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ea036_000.yaml, hash: 'sha256:10001949efb226eda97757c1d786a8a657ee0475dbdaddca4215868d2186680a'}
+  - {seq: 0, filename: KR3ea036_000.yaml, hash: 'sha256:a14f58edda2e646a41f4d95b17af55da2645205814ddbb69e9458e0a50b8abe5'}
   - {seq: 1, filename: KR3ea036_001.yaml, hash: 'sha256:df4419985cf3e86208e5de1c862303282c9325e733057046bfdc2686318a773d'}
   - {seq: 2, filename: KR3ea036_002.yaml, hash: 'sha256:a957c94eac8bb23f1de409db312139f0899bfc9aaf979baf6dcd2c89ac6d7e2f'}
   - {seq: 3, filename: KR3ea036_003.yaml, hash: 'sha256:c0dbb29541425d2daabd21a4dd0b35209788393919aa2f1ec8dbe41bcc182c72'}
@@ -51,7 +51,7 @@ assets:
   - {seq: 31, filename: KR3ea036_031.yaml, hash: 'sha256:fc0f85d3dc4289a29f05c502a5460ceff1e444da841e038f1f4a1761ba0ba6f2'}
   - {seq: 32, filename: KR3ea036_032.yaml, hash: 'sha256:2fe8b5b8357710e42ff6810548871627e4cb9929382ff2876c1c9b59658bdd31'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ea036_000.markers.yaml, hash: 'sha256:5d779f5adb0ad7c41b34b3b8f82383dd2bfbc4493cc48449461d941639663d7e'}
+  - {seq: 0, role: markers, filename: assets/KR3ea036_000.markers.yaml, hash: 'sha256:ebeff1c2c71b8f475be4c753cd25361b59b3aae62c653e82a8063e00dd9a2116'}
   - {seq: 1, role: markers, filename: assets/KR3ea036_001.markers.yaml, hash: 'sha256:70088e6d45ab257c29aeb479b4e30bafd2edd7627309b296a28605994c86275e'}
   - {seq: 2, role: markers, filename: assets/KR3ea036_002.markers.yaml, hash: 'sha256:e0a2fa53ce1e211d3171a142ac7d2b75ac97e4b43c472684282118aca3ad1d1e'}
   - {seq: 3, role: markers, filename: assets/KR3ea036_003.markers.yaml, hash: 'sha256:eed436660dc7acdfe2751d7a76d6f4169437e01c9bdc5174b92d1918adb23118'}
@@ -89,7 +89,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ea036_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 1791
   label: 序
@@ -99,7 +99,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ea036_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 1791
     - 3364
   label: 序
@@ -4665,7 +4665,7 @@ table_of_contents:
   label: 三十死證
   type: section
   level: 4
-hash: sha256:030a41580279fc8e6cf37a017a0668963e4a15e5b5313cbaae9a9d6027e8c6ac
+hash: sha256:0b27948591010b879a3d5b1d0e32e15e2708db759b7272e53ab489c8517c4b8c
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
